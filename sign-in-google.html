@@ -1,0 +1,24 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Google でサインイン</title>
+    <style>
+      body {
+        max-width: 200px;
+        display: flex;
+        flex-direction: column;
+      }
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="sign-in-button">サインイン</button>
+    <div id="sign-out" class="hidden">
+      <span id="email"></span>
+      <button id="sign-out-button">サインアウト</button>
+    </div>
+    <script type="module" src="/src/sign-in-google.js"></script>
+  </body>
+</html>

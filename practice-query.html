@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>買い物リスト</title>
+  <style>
+    body { font-family: Arial, "Hiragino Sans", sans-serif; font-size: 16px; margin: 8px; }
+    h1 { font-size: 32px; margin: 21px 0; }
+    #buttons { margin-bottom: 4px; }
+    #buttons button { font-size: 16px; padding: 4px 8px; }
+    #count { margin: 0 0 4px; }
+    table { border-collapse: collapse; width: 430px; }
+    th, td { border: 1px solid #767676; padding: 8px 12px; text-align: center; }
+    th { background: #ddd; }
+  </style>
+</head>
+<body>
+  <h1>買い物リスト</h1>
+
+  <div id="buttons">
+    <button type="button" id="sort-price-asc">値段が安い順</button>
+    <button type="button" id="sort-price-desc">値段が高い順</button>
+    <button type="button" id="top3-quantity">個数が多い順トップ3</button>
+  </div>
+
+  <p id="count">全3件</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>材料名</th>
+        <th>値段</th>
+        <th>個数</th>
+      </tr>
+    </thead>
+    <tbody id="grocery-list"></tbody>
+  </table>
+
+  <script type="module" src="/src/practice-query.js"></script>
+</body>
+</html>
