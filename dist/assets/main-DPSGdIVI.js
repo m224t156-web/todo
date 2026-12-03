@@ -1,1 +1,0 @@
-import{i as e,r as t}from"./index.esm-CftNhsUp.js";import{t as n}from"./firebase-DPQEYB42.js";var r=document.getElementById(`form-sign-in`);r.onsubmit=t=>{t.preventDefault();let r=new FormData(t.target),i=r.get(`email`),a=r.get(`password`);e(n,i,a).then(()=>{console.log(`成功`)}).catch(e=>{console.log(`失敗`,e.code)})},t(n,e=>{console.log(e==null?`サインアウト`:`サインイン`)});

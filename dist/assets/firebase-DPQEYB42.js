@@ -1,1 +1,0 @@
-import{n as e,s as t}from"./index.esm-CftNhsUp.js";var n=t({apiKey:`AIzaSyA9WOdn-mGoEym20YRJZvTjRiA2nDabGco`,authDomain:`seika-cc-4q-013.firebaseapp.com`,projectId:`seika-cc-4q-013`,storageBucket:`seika-cc-4q-013.firebasestorage.app`,messagingSenderId:`1006497200104`,appId:`1:1006497200104:web:ef727baed9a6832a40565d`,measurementId:`G-X82C7TERCJ`}),r=e(n);export{r as t};

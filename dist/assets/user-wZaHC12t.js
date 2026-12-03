@@ -1,1 +1,0 @@
-import{o as e,r as t}from"./index.esm-CftNhsUp.js";import{t as n}from"./firebase-DPQEYB42.js";var r=document.getElementById(`form-sign-out`);r.onsubmit=t=>{t.preventDefault(),e(n)},t(n,e=>{console.log(e==null?`サインアウト`:`サインイン`)});
