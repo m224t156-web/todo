@@ -34,7 +34,7 @@ function initLogin() {
 
     try {
       await signInWithEmailAndPassword(auth, email, password);
-      location.href = '/TODO.html';
+      location.href = './TODO.html';
     } catch (err) {
       console.error(err);
       errorEl.textContent = `ログインに失敗しました (${err.code})`;
@@ -61,7 +61,7 @@ function initTodo() {
   // ログイン状態の監視（未ログインならログイン画面へ）
   onAuthStateChanged(auth, (user) => {
     if (!user) {
-      location.href = '/index.html';
+      location.href = './index.html';
       return;
     }
     currentUser = user;
@@ -171,7 +171,7 @@ function initTodo() {
   // サインアウト
   signOutBtn.addEventListener('click', async () => {
     await signOut(auth);
-    location.href = '/index.html';
+    location.href = './index.html';
   });
 }
 
